@@ -1,0 +1,14 @@
+{
+    "name": "s11/app-comentarios",
+    "description": "API de comentarios en PHP 8.2 con MySQL",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
